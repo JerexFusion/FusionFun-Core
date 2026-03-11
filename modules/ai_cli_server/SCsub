@@ -1,0 +1,6 @@
+def get_can_build(env):
+    return True
+
+
+def build(env):
+    env.add_source_files(env.modules_sources, "*.cpp")
